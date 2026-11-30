@@ -955,7 +955,8 @@
     <span style="font-weight:800; font-size:1.02rem;">🇬🇧 English Trainer 5.1</span>
     <span style="font-size:0.75rem; color:var(--text-muted); background:var(--bg-subtle); padding:2px 8px; border-radius:10px; border:1px solid var(--border);">Mati Edition · Unit 1</span>
   </div>
-  <div style="display:flex; align-items:center; gap:8px;">
+  <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+    <select id="voiceSelect" class="preset-btn" title="Englische Stimme wählen" onchange="changeVoice(this.value)" style="max-width:170px;"></select>
     <button type="button" id="btnAudioToggle" class="action-btn-sm" onclick="toggleAudio()">🔊 Audio an</button>
     <button type="button" id="btnThemeToggle" class="action-btn-sm" onclick="toggleTheme()">🌓 Design</button>
   </div>
@@ -1316,44 +1317,137 @@ function getAudioContext() {
   return audioCtx;
 }
 
-function playTone(freq, duration, type = "sine") {
+function playTone(freq, duration, volume = 0.08) {
   if (isMuted) return;
   try {
     const ctx = getAudioContext();
     if (ctx.state === 'suspended') ctx.resume();
+    const now = ctx.currentTime;
     const osc = ctx.createOscillator();
     const gain = ctx.createGain();
-    osc.type = type;
-    osc.frequency.setValueAtTime(freq, ctx.currentTime);
-    gain.gain.setValueAtTime(0.12, ctx.currentTime);
-    gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + duration);
+    osc.type = "sine";
+    osc.frequency.setValueAtTime(freq, now);
+    gain.gain.setValueAtTime(0, now);
+    gain.gain.linearRampToValueAtTime(volume, now + 0.015);
+    gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
+    gain.gain.linearRampToValueAtTime(0, now + duration + 0.015);
     osc.connect(gain);
     gain.connect(ctx.destination);
-    osc.start();
-    osc.stop(ctx.currentTime + duration);
+    osc.onended = () => {
+      osc.disconnect();
+      gain.disconnect();
+    };
+    osc.start(now);
+    osc.stop(now + duration + 0.02);
   } catch(e) {}
 }
 
 function playSuccessChime() {
-  playTone(523.25, 0.12); // C5
-  setTimeout(() => playTone(659.25, 0.12), 80); // E5
-  setTimeout(() => playTone(783.99, 0.22), 160); // G5
+  playTone(523.25, 0.12, 0.07);
+  setTimeout(() => playTone(659.25, 0.12, 0.07), 80);
+  setTimeout(() => playTone(783.99, 0.22, 0.07), 160);
 }
 
 function playWrongTone() {
-  playTone(220, 0.18, "sawtooth");
-  setTimeout(() => playTone(180, 0.25, "sawtooth"), 120);
+  // Soft gentle sine double-tap (no harsh buzz)
+  playTone(330, 0.12, 0.05);
+  setTimeout(() => playTone(261.63, 0.16, 0.05), 110);
+}
+
+const NOVELTY_VOICE_NAMES = [
+  "albert", "bad news", "bahh", "bells", "boing", "bubbles", "cellos",
+  "good news", "jester", "organ", "superstar", "trinoids", "whisper",
+  "wobble", "zarvox", "grandma", "grandpa", "eddy", "flo", "reed",
+  "rocko", "sandy", "shelley", "eloquence"
+];
+
+// Prefer clean native/local OS voices first (remote Google voices in Chrome often click at sentence end)
+const PREFERRED_VOICE_PATTERNS = [
+  "serena", "kate", "martha", "samantha", "karen", "moira", "tessa",
+  "daniel", "microsoft sonia", "microsoft libby", "microsoft jenny",
+  "microsoft aria", "google uk english female", "google us english"
+];
+
+let selectedVoiceName = localStorage.getItem("kubi_english_voice") || "";
+
+function getNaturalEnglishVoices() {
+  if (!window.speechSynthesis) return [];
+  const all = window.speechSynthesis.getVoices().filter(v => v.lang && v.lang.toLowerCase().startsWith("en"));
+  const clean = all.filter(v => {
+    const n = v.name.toLowerCase();
+    return !NOVELTY_VOICE_NAMES.some(bad => n.includes(bad));
+  });
+  const list = clean.length > 0 ? clean : all;
+  // Sort local (click-free) voices before remote/online voices
+  return list.sort((a, b) => Number(b.localService) - Number(a.localService));
+}
+
+function pickBestVoice() {
+  const voices = getNaturalEnglishVoices();
+  if (voices.length === 0) return null;
+
+  if (selectedVoiceName) {
+    const saved = voices.find(v => v.name === selectedVoiceName);
+    if (saved) return saved;
+  }
+
+  // First pass: prefer localService voices matching our curated natural list
+  const localVoices = voices.filter(v => v.localService);
+  for (const pref of PREFERRED_VOICE_PATTERNS) {
+    const enhanced = localVoices.find(v => v.name.toLowerCase().includes(pref) && /enhanced|premium|natural/i.test(v.name));
+    if (enhanced) return enhanced;
+    const match = localVoices.find(v => v.name.toLowerCase().includes(pref));
+    if (match) return match;
+  }
+
+  // Second pass: any preferred voice
+  for (const pref of PREFERRED_VOICE_PATTERNS) {
+    const match = voices.find(v => v.name.toLowerCase().includes(pref));
+    if (match) return match;
+  }
+
+  return localVoices.find(v => v.lang.startsWith("en-GB")) || localVoices[0] || voices[0];
+}
+
+function populateVoiceSelector() {
+  const sel = document.getElementById("voiceSelect");
+  if (!sel || !window.speechSynthesis) return;
+  const voices = getNaturalEnglishVoices();
+  if (voices.length === 0) return;
+
+  const active = pickBestVoice();
+  sel.innerHTML = "";
+  voices.forEach(v => {
+    const opt = document.createElement("option");
+    opt.value = v.name;
+    const tag = v.localService ? "" : " · Online";
+    opt.textContent = `🗣️ ${v.name} (${v.lang}${tag})`;
+    if (active && v.name === active.name) opt.selected = true;
+    sel.appendChild(opt);
+  });
+}
+
+function changeVoice(voiceName) {
+  selectedVoiceName = voiceName;
+  localStorage.setItem("kubi_english_voice", voiceName);
+  speakText("Cooking is great!");
 }
 
 function speakText(text, lang = "en-GB") {
   if (isMuted || !window.speechSynthesis) return;
-  window.speechSynthesis.cancel();
+  if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+    window.speechSynthesis.cancel();
+  }
   const utt = new SpeechSynthesisUtterance(text);
-  utt.lang = lang;
-  utt.rate = 0.88; // gently paced for 5th graders
-  const voices = window.speechSynthesis.getVoices();
-  const voice = voices.find(v => v.lang.startsWith("en-GB")) || voices.find(v => v.lang.startsWith("en"));
-  if (voice) utt.voice = voice;
+  const voice = pickBestVoice();
+  if (voice) {
+    utt.voice = voice;
+    utt.lang = voice.lang;
+  } else {
+    utt.lang = lang;
+  }
+  utt.rate = 0.92;
+  utt.pitch = 1.0;
   window.speechSynthesis.speak(utt);
 }
 
@@ -1438,7 +1532,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Load voices for speech synth
   if (window.speechSynthesis) {
-    window.speechSynthesis.onvoiceschanged = () => {};
+    populateVoiceSelector();
+    window.speechSynthesis.onvoiceschanged = populateVoiceSelector;
   }
 });
 

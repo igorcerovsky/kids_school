@@ -485,6 +485,28 @@
         </div>
       </a>
 
+      <!-- English Trainer (Mati 5.2 - Simple Present) -->
+      <a href="english/Mati_5_2/index.html" class="app-card" data-category="english">
+        <div>
+          <div class="card-top">
+            <div class="card-icon">🇬🇧</div>
+            <span class="badge badge-cat-english" style="background: rgba(37, 99, 235, 0.12); color: #2563eb; border: 1px solid rgba(37, 99, 235, 0.28);">English</span>
+          </div>
+          <h3 class="card-title" id="cardTitleEnglishMati52">English Trainer 5.2 – Simple Present (Mati)</h3>
+          <p class="card-desc" id="cardDescEnglishMati52">Simple Present trainer for 5th grade English: 3rd-person -s/-es, don't/doesn't negation, Do/Does questions, and emphatic do/does with British audio.</p>
+          <div class="card-pills">
+            <span class="card-pill">80 Exercises</span>
+            <span class="card-pill">-s / -es</span>
+            <span class="card-pill">don't / doesn't</span>
+            <span class="card-pill">Do / Does</span>
+          </div>
+        </div>
+        <div class="card-action">
+          <span class="card-action-text">Launch app</span>
+          <span>→</span>
+        </div>
+      </a>
+
       <!-- Instrumente 1 -->
       <a href="musik/instrumente_1.html" class="app-card" data-category="music">
         <div>
@@ -585,6 +607,7 @@
           slovneDruhy: { title: "Parts of Speech (Slovné druhy)", desc: "Slovak grammar trainer: master all 10 parts of speech with speed analytics and matrix progress." },
           wortarten: { title: "Parts of Speech Game (Wortarten)", desc: "Playful German grammar: classifying parts of speech (Nouns, Verbs, Adjectives)." },
           englishMati: { title: "English Trainer 5.1 (Mati)", desc: "Vocabulary & grammar trainer for 5th grade English: 163 vocab words & 75 grammar exercises (to be, there is/are, can/can't, question words, imperatives, possessives) with native British audio." },
+          englishMati52: { title: "English Trainer 5.2 – Simple Present (Mati)", desc: "Simple Present trainer for 5th grade English: 3rd-person -s/-es, don't/doesn't negation, Do/Does questions, and emphatic do/does with British audio." },
           mus1: { title: "Keyboard Instruments Quiz", desc: "Learn about keyboard musical instruments with an interactive quiz." },
           mus2: { title: "String Instruments Quiz 1", desc: "Quiz on string musical instruments for children (Part 1)." },
           mus3: { title: "String Instruments Quiz 2", desc: "Continuation quiz on string musical instruments (Part 2)." },
@@ -615,6 +638,7 @@
           slovneDruhy: { title: "Slovné druhy", desc: "Slovenská gramatika: určovanie všetkých 10 slovných druhov s meraním rýchlosti a maticou viet." },
           wortarten: { title: "Wortarten Lernspiel", desc: "Nemecká gramatika hrou: určovanie a triedenie slovných druhov (Nomen, Verben, Adjektive)." },
           englishMati: { title: "English Trainer 5.1 (Mati)", desc: "Tréning slovnej zásoby a gramatiky pre 5. ročník: 163 slovíčok a 75 gramatických cvičení (to be, there is/are, can/can't, otázky, imperatív, privlastňovacie zámená) s britským audiom." },
+          englishMati52: { title: "English Trainer 5.2 – Simple Present (Mati)", desc: "Tréning Simple Present pre 5. ročník: 80 cvičení na -s/-es, zápor don't/doesn't, otázky Do/Does a zdôraznenie do/does s britským audiom." },
           mus1: { title: "Tasteninstrumente Quiz", desc: "Poznávanie klávesových hudobných nástrojov a kvíz z hudobnej výchovy." },
           mus2: { title: "Saiteninstrumente Quiz 1", desc: "Kvíz o strunových hudobných nástrojoch pre deti (1. časť)." },
           mus3: { title: "Saiteninstrumente Quiz 2", desc: "Pokračovanie kvízu o strunových hudobných nástrojoch (2. časť)." },
@@ -645,6 +669,7 @@
           slovneDruhy: { title: "Slowakische Wortarten", desc: "Slowakische Grammatik: Alle 10 Wortarten bestimmen mit Reaktionszeitmessung und Satz-Matrix." },
           wortarten: { title: "Wortarten Lernspiel", desc: "Deutsche Grammatik spielerisch lernen: Wortarten bestimmen (Nomen, Verben, Adjektive)." },
           englishMati: { title: "English Trainer 5.1 (Mati)", desc: "Vokabel- & Grammatiktraining für Klasse 5: 163 Vokabeln & 75 Grammatikübungen (to be, there is/are, can/can't, Fragewörter, Imperativ, my/his/her) mit Audio." },
+          englishMati52: { title: "English Trainer 5.2 – Simple Present (Mati)", desc: "Simple Present Trainer für Klasse 5: 80 Übungen zu -s/-es, Verneinung (don't/doesn't), Fragen (Do/Does) und Betonung (do/does = doch!) mit Audio." },
           mus1: { title: "Tasteninstrumente Quiz", desc: "Tasteninstrumente kennenlernen mit einem interaktiven Musikquiz." },
           mus2: { title: "Saiteninstrumente Quiz 1", desc: "Quiz über Saiteninstrumente für Kinder (Teil 1)." },
           mus3: { title: "Saiteninstrumente Quiz 2", desc: "Fortsetzung des Quiz über Saiteninstrumente (Teil 2)." },
@@ -717,6 +742,10 @@
       if (document.getElementById("cardTitleEnglishMati")) {
         document.getElementById("cardTitleEnglishMati").innerText = t.cards.englishMati.title;
         document.getElementById("cardDescEnglishMati").innerText = t.cards.englishMati.desc;
+      }
+      if (document.getElementById("cardTitleEnglishMati52")) {
+        document.getElementById("cardTitleEnglishMati52").innerText = t.cards.englishMati52.title;
+        document.getElementById("cardDescEnglishMati52").innerText = t.cards.englishMati52.desc;
       }
       document.getElementById("cardTitleMus1").innerText = t.cards.mus1.title;
       document.getElementById("cardDescMus1").innerText = t.cards.mus1.desc;
