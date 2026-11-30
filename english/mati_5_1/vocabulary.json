@@ -1,0 +1,817 @@
+[
+  {
+    "english": "to cook",
+    "german": "kochen",
+    "example_sentence": "Cooking is great!"
+  },
+  {
+    "english": "netball",
+    "german": "Korbball",
+    "example_sentence": "Netball is a girls’ game at British schools."
+  },
+  {
+    "english": "he’s",
+    "german": "er ist",
+    "example_sentence": "Karam is from Egypt. He’s eleven."
+  },
+  {
+    "english": "good",
+    "german": "gut",
+    "example_sentence": "Ryan and Sherlock are good friends."
+  },
+  {
+    "english": "brother",
+    "german": "Bruder",
+    "example_sentence": "Ryan and Ruby are brother and sister."
+  },
+  {
+    "english": "Who is it?",
+    "german": "Wer ist es?",
+    "example_sentence": "Who is it? – It’s Lily!"
+  },
+  {
+    "english": "or",
+    "german": "oder",
+    "example_sentence": "“My favourite colour is blue.” – Is it Ruby or Ryan?"
+  },
+  {
+    "english": "hobby / hobbies",
+    "german": "Hobby",
+    "example_sentence": "Cooking and taking photos are two great hobbies."
+  },
+  {
+    "english": "You too?",
+    "german": "Du/ihr/Sie auch?",
+    "example_sentence": "I’m from Leipzig. You too?"
+  },
+  {
+    "english": "to watch",
+    "german": "beobachten; (sich) ansehen; zuschauen",
+    "example_sentence": "Let’s watch videos."
+  },
+  {
+    "english": "you’re (= you are)",
+    "german": "du bist; Sie sind",
+    "example_sentence": "You’re my best friend."
+  },
+  {
+    "english": "My turn.",
+    "german": "Ich bin dran.",
+    "example_sentence": "It’s my turn."
+  },
+  {
+    "english": "to draw",
+    "german": "zeichnen",
+    "example_sentence": "I can draw a cat."
+  },
+  {
+    "english": "picture",
+    "german": "Bild; Foto",
+    "example_sentence": "You draw a picture. / You take a picture."
+  },
+  {
+    "english": "pet",
+    "german": "Haustier",
+    "example_sentence": "Sherlock is a pet."
+  },
+  {
+    "english": "game",
+    "german": "Spiel",
+    "example_sentence": "We can play my new game."
+  },
+  {
+    "english": "to sing",
+    "german": "singen",
+    "example_sentence": "Can you sing?"
+  },
+  {
+    "english": "horse",
+    "german": "Pferd",
+    "example_sentence": "You can ride a bike or a horse."
+  },
+  {
+    "english": "to dance",
+    "german": "tanzen",
+    "example_sentence": "I like dancing."
+  },
+  {
+    "english": "at Ruby and Ryan’s house",
+    "german": "bei Ruby und Ryan zu Hause",
+    "example_sentence": "Sherlock lives at Ruby and Ryan’s house."
+  },
+  {
+    "english": "house",
+    "german": "Haus",
+    "example_sentence": "Karam’s house is in Greenwich."
+  },
+  {
+    "english": "bored",
+    "german": "gelangweilt",
+    "example_sentence": "I’m bored."
+  },
+  {
+    "english": "Let’s …",
+    "german": "Lass(t) uns …",
+    "example_sentence": "Let’s play in the park!"
+  },
+  {
+    "english": "to go (to)",
+    "german": "gehen (zu/nach); fahren (zu/nach)",
+    "example_sentence": "I live in Greenwich now and I go to a new school."
+  },
+  {
+    "english": "to",
+    "german": "zu; nach; auf; in",
+    "example_sentence": null
+  },
+  {
+    "english": "How are you?",
+    "german": "Wie geht es dir?; Wie geht es euch?; Wie geht es Ihnen?",
+    "example_sentence": "How are you? – I’m OK."
+  },
+  {
+    "english": "fine",
+    "german": "gut; in Ordnung; schön",
+    "example_sentence": "I’m fine."
+  },
+  {
+    "english": "Thanks.",
+    "german": "Danke.",
+    "example_sentence": "Thanks for the photos."
+  },
+  {
+    "english": "this",
+    "german": "dies; diese/-r/-s",
+    "example_sentence": "This is my dog."
+  },
+  {
+    "english": "she",
+    "german": "sie",
+    "example_sentence": "Ruby is my friend. She is eleven."
+  },
+  {
+    "english": "here",
+    "german": "hier",
+    "example_sentence": "This is my house. I live here."
+  },
+  {
+    "english": "tomorrow",
+    "german": "morgen",
+    "example_sentence": "Today is Friday. Tomorrow is Saturday."
+  },
+  {
+    "english": "the first day of school",
+    "german": "der erste Schultag",
+    "example_sentence": null
+  },
+  {
+    "english": "yes",
+    "german": "ja",
+    "example_sentence": "Are you from Greenwich? – Yes, you too?"
+  },
+  {
+    "english": "Come on!",
+    "german": "Komm(t) schon!; Komm(t) jetzt!",
+    "example_sentence": "Come on! I’m bored, let’s go!"
+  },
+  {
+    "english": "to come",
+    "german": "kommen",
+    "example_sentence": "Can you come to my house tomorrow?"
+  },
+  {
+    "english": "It’s time for …",
+    "german": "Es ist Zeit für …",
+    "example_sentence": "It’s time for school, let’s go."
+  },
+  {
+    "english": "ice cream",
+    "german": "Eis; Eiscreme",
+    "example_sentence": "The friends like ice cream."
+  },
+  {
+    "english": "can’t",
+    "german": "kann nicht; können nicht",
+    "example_sentence": "I can’t sing. Can you?"
+  },
+  {
+    "english": "me",
+    "german": "mich; mir",
+    "example_sentence": "Can you see me?"
+  },
+  {
+    "english": "thing",
+    "german": "Ding; Sache",
+    "example_sentence": null
+  },
+  {
+    "english": "exercise book",
+    "german": "Übungsheft",
+    "example_sentence": "The exercise books are blue and orange."
+  },
+  {
+    "english": "marker",
+    "german": "Leuchtstift",
+    "example_sentence": "I have two markers."
+  },
+  {
+    "english": "pen",
+    "german": "Füller",
+    "example_sentence": "I have blue, green and red pens."
+  },
+  {
+    "english": "pencil",
+    "german": "Bleistift; Buntstift",
+    "example_sentence": "Where are my pencils?"
+  },
+  {
+    "english": "pencil case",
+    "german": "Federmäppchen; Mäppchen",
+    "example_sentence": "My pencil case is green."
+  },
+  {
+    "english": "rubber",
+    "german": "Radiergummi",
+    "example_sentence": "I can see two rubbers in the picture."
+  },
+  {
+    "english": "ruler",
+    "german": "Lineal",
+    "example_sentence": "My ruler is in my pencil case."
+  },
+  {
+    "english": "schoolbag",
+    "german": "Schultasche",
+    "example_sentence": "My exercise book is in my schoolbag."
+  },
+  {
+    "english": "book",
+    "german": "Buch",
+    "example_sentence": "Look at this picture in my book."
+  },
+  {
+    "english": "year",
+    "german": "Jahr; Schuljahr",
+    "example_sentence": "This is my first year at Thomas Tallis."
+  },
+  {
+    "english": "to look at",
+    "german": "anschauen; ansehen",
+    "example_sentence": "Look at this picture in my book."
+  },
+  {
+    "english": "us",
+    "german": "uns",
+    "example_sentence": "Can you hear us?"
+  },
+  {
+    "english": "to look",
+    "german": "schauen; sehen; aussehen",
+    "example_sentence": "Where’s my ruler? – Look in your pencil case."
+  },
+  {
+    "english": "over there",
+    "german": "da drüben; dort drüben; nach dort drüben",
+    "example_sentence": "Your school things are over there."
+  },
+  {
+    "english": "nervous",
+    "german": "nervös; aufgeregt",
+    "example_sentence": "I’m nervous."
+  },
+  {
+    "english": "Don’t worry!",
+    "german": "Keine Sorge!",
+    "example_sentence": "It’s OK. Don’t worry!"
+  },
+  {
+    "english": "to sit",
+    "german": "sitzen",
+    "example_sentence": "Where can we sit? – Let’s sit here, OK?"
+  },
+  {
+    "english": "together",
+    "german": "zusammen; miteinander; gemeinsam",
+    "example_sentence": "Let’s go to school together."
+  },
+  {
+    "english": "sports ground",
+    "german": "Sportplatz",
+    "example_sentence": "Let’s play football on the sports ground."
+  },
+  {
+    "english": "why",
+    "german": "warum",
+    "example_sentence": "Why is Sherlock at school?"
+  },
+  {
+    "english": "Mrs",
+    "german": "Frau (Anrede)",
+    "example_sentence": null
+  },
+  {
+    "english": "teacher",
+    "german": "Lehrer/-in",
+    "example_sentence": "The teachers at TTS are great."
+  },
+  {
+    "english": "please",
+    "german": "bitte",
+    "example_sentence": "Can we sit together, please?"
+  },
+  {
+    "english": "to take",
+    "german": "nehmen; mitnehmen; wegnehmen; bringen; mitbringen",
+    "example_sentence": "Ryan can’t take Sherlock to school. / Take that ball and go play with Sherlock."
+  },
+  {
+    "english": "home",
+    "german": "nach Hause",
+    "example_sentence": "Let’s go home."
+  },
+  {
+    "english": "crazy",
+    "german": "verrückt",
+    "example_sentence": "Sherlock, why are you at school?! You’re crazy, go home!"
+  },
+  {
+    "english": "Look!",
+    "german": "Schau/Schaut mal!",
+    "example_sentence": "Look! It’s Sherlock!"
+  },
+  {
+    "english": "That’s … (= that is)",
+    "german": "Das ist …",
+    "example_sentence": "That’s my friend Ryan over there."
+  },
+  {
+    "english": "in front of",
+    "german": "vor",
+    "example_sentence": "Look, it’s Sherlock, in front of the school!"
+  },
+  {
+    "english": "happy",
+    "german": "glücklich; froh; fröhlich",
+    "example_sentence": "Sherlock is a happy dog."
+  },
+  {
+    "english": "to think",
+    "german": "denken; nachdenken; glauben; finden; meinen",
+    "example_sentence": "I think Sherlock is bored. Let’s play with him."
+  },
+  {
+    "english": "angry",
+    "german": "wütend; zornig; verärgert; böse",
+    "example_sentence": "The teacher is angry."
+  },
+  {
+    "english": "surprised",
+    "german": "überrascht",
+    "example_sentence": "The friends are surprised to see Sherlock at school."
+  },
+  {
+    "english": "sad",
+    "german": "traurig",
+    "example_sentence": "sad ↔ happy"
+  },
+  {
+    "english": "uniform",
+    "german": "Uniform",
+    "example_sentence": "The uniforms at Thomas Tallis School are grey and blue."
+  },
+  {
+    "english": "boring",
+    "german": "langweilig",
+    "example_sentence": "School can be boring."
+  },
+  {
+    "english": "ugly",
+    "german": "hässlich",
+    "example_sentence": "That photo is ugly! Take a new photo, please."
+  },
+  {
+    "english": "silly",
+    "german": "dumm; doof; albern",
+    "example_sentence": "That’s a silly game! Let’s play a new game."
+  },
+  {
+    "english": "to look for",
+    "german": "suchen nach",
+    "example_sentence": "Let’s look for Sherlock."
+  },
+  {
+    "english": "no",
+    "german": "kein/-e",
+    "example_sentence": "No cats in my bedroom!"
+  },
+  {
+    "english": "today",
+    "german": "heute",
+    "example_sentence": "Today is the first day of school."
+  },
+  {
+    "english": "bedroom",
+    "german": "Schlafzimmer",
+    "example_sentence": "The walls in my bedroom are green."
+  },
+  {
+    "english": "under",
+    "german": "unter",
+    "example_sentence": "Sherlock, why are you under my bed?"
+  },
+  {
+    "english": "bed",
+    "german": "Bett",
+    "example_sentence": "That’s Sherlock’s bed, not Ryan’s."
+  },
+  {
+    "english": "Good morning.",
+    "german": "Guten Morgen.",
+    "example_sentence": "Good morning, Mrs Wilson."
+  },
+  {
+    "english": "tutor",
+    "german": "Klassenlehrer/-in",
+    "example_sentence": null
+  },
+  {
+    "english": "no",
+    "german": "nein",
+    "example_sentence": "Are you ten? – No, I’m not. I’m eleven."
+  },
+  {
+    "english": "not",
+    "german": "nicht",
+    "example_sentence": "I’m not ten, I’m eleven!"
+  },
+  {
+    "english": "friendly",
+    "german": "freundlich; nett",
+    "example_sentence": "Mrs Wilson is friendly."
+  },
+  {
+    "english": "to help",
+    "german": "helfen",
+    "example_sentence": "I can’t do this. Can you help me, please?"
+  },
+  {
+    "english": "question",
+    "german": "Frage",
+    "example_sentence": "Question: How old are you?"
+  },
+  {
+    "english": "planner",
+    "german": "Handbuch; Kalender",
+    "example_sentence": null
+  },
+  {
+    "english": "timetable",
+    "german": "Stundenplan; Fahrplan",
+    "example_sentence": "A timetable shows you what lessons you have, and when."
+  },
+  {
+    "english": "map",
+    "german": "Stadtplan; Landkarte",
+    "example_sentence": "Look at the map in your book."
+  },
+  {
+    "english": "rule",
+    "german": "Regel",
+    "example_sentence": "You can read the rules in the planner."
+  },
+  {
+    "english": "Don’t be late for school.",
+    "german": "Komm(t) nicht zu spät zur Schule.",
+    "example_sentence": null
+  },
+  {
+    "english": "lesson",
+    "german": "Unterrichtsstunde; Schulstunde; Unterricht",
+    "example_sentence": "What’s your favourite lesson?"
+  },
+  {
+    "english": "strict",
+    "german": "streng; strikt",
+    "example_sentence": "The school rules are strict."
+  },
+  {
+    "english": "library",
+    "german": "Bibliothek; Bücherei",
+    "example_sentence": null
+  },
+  {
+    "english": "an",
+    "german": "ein/-e",
+    "example_sentence": null
+  },
+  {
+    "english": "assembly",
+    "german": "Versammlung; Morgenappell",
+    "example_sentence": null
+  },
+  {
+    "english": "hall",
+    "german": "Halle; Saal",
+    "example_sentence": "Let’s go to the assembly hall."
+  },
+  {
+    "english": "gym(nasium)",
+    "german": "Turnhalle",
+    "example_sentence": null
+  },
+  {
+    "english": "recording studio",
+    "german": "Aufnahmestudio; Tonstudio",
+    "example_sentence": null
+  },
+  {
+    "english": "to show",
+    "german": "zeigen",
+    "example_sentence": "Show me your new skates."
+  },
+  {
+    "english": "tour",
+    "german": "Tour; Fahrt; Rundgang",
+    "example_sentence": "Let’s take a tour of TTS."
+  },
+  {
+    "english": "to have lunch",
+    "german": "zu Mittag essen",
+    "example_sentence": "Can we have lunch?"
+  },
+  {
+    "english": "cafeteria",
+    "german": "Cafeteria",
+    "example_sentence": "Lunch at school is in the cafeteria."
+  },
+  {
+    "english": "Excuse me …",
+    "german": "Entschuldigung!; Entschuldigen Sie!",
+    "example_sentence": null
+  },
+  {
+    "english": "art",
+    "german": "Kunst; Kunstunterricht",
+    "example_sentence": "My favourite lesson is art."
+  },
+  {
+    "english": "word",
+    "german": "Wort",
+    "example_sentence": "‘Dog’ is the English word for ‘Hund’."
+  },
+  {
+    "english": "place",
+    "german": "Ort; Stelle; Platz",
+    "example_sentence": null
+  },
+  {
+    "english": "people",
+    "german": "Leute; Menschen",
+    "example_sentence": "Sshhh! People are in the library."
+  },
+  {
+    "english": "nice",
+    "german": "schön; nett; lieb",
+    "example_sentence": "You’re a nice dog, Sherlock!"
+  },
+  {
+    "english": "there is/are",
+    "german": "da ist/sind; es gibt",
+    "example_sentence": "Look, there’s a dog. And there are two cats."
+  },
+  {
+    "english": "class",
+    "german": "Klasse; Schulklasse",
+    "example_sentence": "This is my new class. The students are nice."
+  },
+  {
+    "english": "media centre",
+    "german": "Medienzentrum",
+    "example_sentence": null
+  },
+  {
+    "english": "table",
+    "german": "Tisch",
+    "example_sentence": "Can you see a table in the picture?"
+  },
+  {
+    "english": "headphones",
+    "german": "Kopfhörer",
+    "example_sentence": null
+  },
+  {
+    "english": "to use",
+    "german": "benutzen; verwenden; gebrauchen",
+    "example_sentence": "Can I use your red pen, please?"
+  },
+  {
+    "english": "break",
+    "german": "Pause",
+    "example_sentence": "After the first two lessons there’s a break."
+  },
+  {
+    "english": "power socket",
+    "german": "Steckdose",
+    "example_sentence": null
+  },
+  {
+    "english": "reading corner",
+    "german": "Leseecke",
+    "example_sentence": null
+  },
+  {
+    "english": "(news)paper",
+    "german": "Zeitung",
+    "example_sentence": "Look at that funny photo in the newspaper!"
+  },
+  {
+    "english": "magazine",
+    "german": "Zeitschrift",
+    "example_sentence": "I like football magazines."
+  },
+  {
+    "english": "to find",
+    "german": "finden; herausfinden",
+    "example_sentence": "I can’t find the recording studio. Where is it?"
+  },
+  {
+    "english": "man / men",
+    "german": "Mann / Männer",
+    "example_sentence": "The man in the photo is my dad."
+  },
+  {
+    "english": "behind",
+    "german": "hinter",
+    "example_sentence": "behind ↔ in front of"
+  },
+  {
+    "english": "information desk",
+    "german": "Infotheke",
+    "example_sentence": "Do you have information about Greenwich?"
+  },
+  {
+    "english": "noticeboard",
+    "german": "schwarzes Brett",
+    "example_sentence": "What information is there on the noticeboard? I can’t see it from here."
+  },
+  {
+    "english": "next to",
+    "german": "neben",
+    "example_sentence": "I like this picture! That’s my best friend next to me."
+  },
+  {
+    "english": "door",
+    "german": "Tür",
+    "example_sentence": "That’s his house – with the green door."
+  },
+  {
+    "english": "wall",
+    "german": "Wand; Mauer",
+    "example_sentence": "What colour are the walls in your room?"
+  },
+  {
+    "english": "chair",
+    "german": "Stuhl",
+    "example_sentence": "There are two chairs in my room."
+  },
+  {
+    "english": "clock",
+    "german": "Uhr",
+    "example_sentence": "Look at the clock! We’re late for school!"
+  },
+  {
+    "english": "desk",
+    "german": "Schreibtisch",
+    "example_sentence": "In the classroom there are 20 desks for 20 students."
+  },
+  {
+    "english": "room",
+    "german": "Zimmer; Raum",
+    "example_sentence": "What colour is your room?"
+  },
+  {
+    "english": "to say",
+    "german": "sagen; aufsagen; sprechen",
+    "example_sentence": "Can you say the alphabet?"
+  },
+  {
+    "english": "there",
+    "german": "da; dort; dahin; dorthin",
+    "example_sentence": "Look there!"
+  },
+  {
+    "english": "student",
+    "german": "Schüler/-in; Student/-in",
+    "example_sentence": "Ryan, Ruby, Karam and Lily are students at TTS."
+  },
+  {
+    "english": "to want (to)",
+    "german": "wollen; mögen",
+    "example_sentence": "I want to play a game."
+  },
+  {
+    "english": "drink",
+    "german": "Getränk",
+    "example_sentence": "Where’s your drink? – It’s in my schoolbag."
+  },
+  {
+    "english": "classroom",
+    "german": "Klassenzimmer",
+    "example_sentence": null
+  },
+  {
+    "english": "my",
+    "german": "mein/-e",
+    "example_sentence": null
+  },
+  {
+    "english": "your",
+    "german": "dein/-e",
+    "example_sentence": null
+  },
+  {
+    "english": "his",
+    "german": "sein/-e",
+    "example_sentence": null
+  },
+  {
+    "english": "her",
+    "german": "ihr/-e",
+    "example_sentence": null
+  },
+  {
+    "english": "its",
+    "german": "sein/-e",
+    "example_sentence": null
+  },
+  {
+    "english": "our",
+    "german": "unser/-e",
+    "example_sentence": "Our homework today is easy."
+  },
+  {
+    "english": "your",
+    "german": "euer/eure; Ihr/-e",
+    "example_sentence": null
+  },
+  {
+    "english": "their",
+    "german": "ihr/-e",
+    "example_sentence": null
+  },
+  {
+    "english": "What’s wrong?",
+    "german": "Was ist los?; Was stimmt nicht?",
+    "example_sentence": "What’s wrong? Why are you sad?"
+  },
+  {
+    "english": "scary",
+    "german": "unheimlich; gruselig; beängstigend",
+    "example_sentence": null
+  },
+  {
+    "english": "everything",
+    "german": "alles",
+    "example_sentence": "Don’t worry. Everything is OK."
+  },
+  {
+    "english": "mum",
+    "german": "Mama",
+    "example_sentence": "Where is your mum, Lily?"
+  },
+  {
+    "english": "parents",
+    "german": "Eltern",
+    "example_sentence": null
+  },
+  {
+    "english": "divorced",
+    "german": "geschieden",
+    "example_sentence": null
+  },
+  {
+    "english": "alone",
+    "german": "allein; ohne fremde Hilfe",
+    "example_sentence": "Look! I can ride my bike alone."
+  },
+  {
+    "english": "easy",
+    "german": "einfach; leicht",
+    "example_sentence": null
+  },
+  {
+    "english": "after",
+    "german": "nach (zeitlich)",
+    "example_sentence": "Let’s go to the park after school."
+  },
+  {
+    "english": "dad",
+    "german": "Papa",
+    "example_sentence": "My dad is from Poland."
+  },
+  {
+    "english": "to be right",
+    "german": "recht haben",
+    "example_sentence": "Greenwich is in London. – You’re right."
+  }
+]
